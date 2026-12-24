@@ -2,7 +2,7 @@ const products = window.ALWAAN_PRODUCTS || [];
 const money = n => "Rs " + Number(n).toLocaleString("en-PK");
 let cart = JSON.parse(localStorage.getItem("alwaanCart") || "[]");
 let activeCategory = "All";
-const grid = document.getElementById("productGrid");
+const grid = document.getElementById("productGrid");https://github.com/asharyt870-bit/jgfmv/edit/main/script%20(4).js
 const filters = document.getElementById("filters");
 const search = document.getElementById("searchInput");
 function save(){localStorage.setItem("alwaanCart",JSON.stringify(cart));renderCart()}
